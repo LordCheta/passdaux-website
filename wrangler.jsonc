@@ -1,7 +1,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	// Static assets only: there is no Worker code, Cloudflare just serves build/.
-	"name": "passdaux-website",
+	"name": "passdaux",
 	"compatibility_date": "2026-06-01",
 	"assets": {
 		"directory": "./build"
