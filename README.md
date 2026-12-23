@@ -16,10 +16,10 @@ The survey numbers on the page come from the team's own needfinding. The course 
 
 The site runs on Cloudflare as static assets (`wrangler.jsonc`). The GitHub repo is imported once under **Workers & Pages > Create > Import a repository**, with these settings:
 
-| Setting        | Value                                              |
-| -------------- | -------------------------------------------------- |
-| Project name   | `passdaux` (must match `name` in `wrangler.jsonc`) |
-| Build command  | `npm run check && npm test && npm run build`       |
-| Deploy command | `npx wrangler deploy`                              |
+| Setting        | Value                                                      |
+| -------------- | ---------------------------------------------------------- |
+| Project name   | `passdaux-website` (must match `name` in `wrangler.jsonc`) |
+| Build command  | `npm run check && npm test && npm run build`               |
+| Deploy command | `npx wrangler deploy`                                      |
 
 After that, every push to `main` deploys.
