@@ -13,6 +13,12 @@
 	--red: #d92b20;
 	--blue: #2340e0;
 	--green: #00805f;
+	/* The page's own colors, in the order they blend. All light, so ink reads on every one. */
+	--apricot: #ffb36b;
+	--rose: #ffa3c0;
+	--lilac: #cdb8ff;
+	--sky: #a3c4ff;
+	--mint: #aeead0;
 	--pink: #ff8fbe;
 	--ink: #17132b;
 	--ink-700: #2d2749;
@@ -27,10 +33,25 @@ html {
 }
 body {
 	margin: 0;
-	background: #fff;
+	background: var(--yellow);
 	color: var(--ink);
 	font: 17px/1.55 var(--sans);
 	overflow-x: clip;
+}
+/* One blend runs the whole length of the page, so no section has an edge. */
+.page {
+	position: relative;
+	isolation: isolate;
+	background: linear-gradient(
+		in oklab,
+		var(--yellow) 8%,
+		var(--apricot) 23%,
+		var(--rose) 38%,
+		var(--lilac) 56%,
+		var(--sky) 73%,
+		var(--mint) 87%,
+		var(--yellow)
+	);
 }
 .wrap {
 	width: min(1240px, 100% - max(10vw, 32px));
@@ -112,7 +133,7 @@ section {
 	color: var(--ink);
 }
 .ghost:hover {
-	background: var(--yellow-100);
+	background: rgb(255 255 255 / 0.45);
 }
 @media (prefers-reduced-motion: reduce) {
 	html {

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { add, advance, undo, type Party, type Song } from '$lib/queue';
+	import { ripple } from '$lib/Waves.svelte';
 
 	const ME = 'You';
 	const LENGTH = 24; // seconds each pretend song lasts
@@ -49,6 +50,7 @@
 	function request(song: Song) {
 		const r = add(party, song, ME);
 		if (r.ok && !party.now) played = 0;
+		if (r.ok) ripple(colors[ME]);
 		party = r.party;
 		note = r.note;
 	}
@@ -59,6 +61,7 @@
 	function skip() {
 		party = advance(party);
 		played = 0;
+		if (party.now) ripple(colors[party.now.by]);
 		// The other guests keep the line from running dry.
 		for (let i = 0; i < others.length && party.next.length < 2; i++) {
 			const o = others[turn++ % others.length];
@@ -239,6 +242,7 @@
 	}
 	.next {
 		padding: clamp(18px, 2vw, 28px);
+		color: #fff;
 	}
 	.next ol {
 		margin-top: 14px;

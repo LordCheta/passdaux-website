@@ -10,7 +10,7 @@
 </script>
 
 <svg
-	viewBox="0 0 640 640"
+	viewBox="0 0 640 704"
 	role="img"
 	aria-label="Five phones, each with its own cable, all plugged into one big speaker"
 >

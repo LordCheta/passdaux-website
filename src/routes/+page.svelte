@@ -142,10 +142,6 @@
 </footer>
 
 <style>
-	header {
-		background: var(--yellow);
-		overflow: hidden;
-	}
 	nav {
 		display: flex;
 		flex-wrap: wrap;
@@ -171,7 +167,7 @@
 		display: grid;
 		grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
 		gap: clamp(24px, 4vw, 56px);
-		align-items: end;
+		align-items: center;
 		padding-top: 24px;
 	}
 	.words {
@@ -192,10 +188,6 @@
 		flex-wrap: wrap;
 		gap: 12px;
 		margin-block: 26px 14px;
-	}
-	.try {
-		background: var(--ink);
-		color: #fff;
 	}
 	.counts {
 		display: grid;
@@ -221,21 +213,17 @@
 	}
 	.dots i {
 		aspect-ratio: 1;
-		border: 3px solid var(--red);
+		border: 3px solid var(--ink);
 		border-radius: 50%;
 	}
 	.dots .on {
-		background: var(--red);
+		background: var(--ink);
 	}
 	.lessons {
 		display: grid;
 		grid-template-columns: repeat(3, minmax(0, 1fr));
 		gap: 28px clamp(24px, 4vw, 56px);
 		margin-bottom: 24px;
-	}
-	.progress {
-		background: var(--blue);
-		color: #fff;
 	}
 	.split {
 		display: grid;
@@ -265,9 +253,9 @@
 		z-index: 1;
 		width: 24px;
 		height: 24px;
-		border: 4px solid #fff;
+		border: 4px solid var(--ink);
 		border-radius: 50%;
-		background: var(--blue);
+		background: #fff;
 	}
 	li:not(:last-child)::after {
 		content: '';
@@ -276,22 +264,19 @@
 		top: 20px;
 		bottom: -4px;
 		width: 2px;
-		background: #fff;
+		background: var(--ink);
 	}
 	.done::before {
-		background: #fff;
+		background: var(--ink);
 	}
 	.done:not(:last-child)::after {
 		left: 9px;
 		width: 6px;
-		background: var(--yellow);
 	}
 	.now::before {
 		background: var(--yellow);
 	}
 	footer {
-		--plug: var(--blue);
-		background: var(--yellow);
 		padding-block: 40px;
 	}
 	footer .wrap {
