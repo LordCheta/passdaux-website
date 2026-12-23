@@ -132,8 +132,9 @@
 	<div class="wrap">
 		<Logo />
 		<p>
-			Started as a Human-Computer Interaction project at Georgia Tech by Cheta, Onyeka and Chisom.
-			Now being built by <a href="https://portfolio.chxta.workers.dev/">Cheta</a>.
+			Started as a Human-Computer Interaction project at Georgia Tech by Cheta, Onyeka and <a
+				href="https://www.chisomnwokwu.com/">Chisom</a
+			>. Now being built by <a href="https://portfolio.chxta.workers.dev/">Cheta</a>.
 		</p>
 	</div>
 </footer>
