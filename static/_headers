@@ -1,0 +1,8 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# No long-lived Cache-Control for hashed files: Cloudflare applies these rules to 404s too, so a
+# visitor arriving mid-deploy would keep a "not found" stylesheet or script for as long as we said.
+# The default (revalidate every time) recovers on the next load.

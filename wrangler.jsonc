@@ -1,0 +1,11 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Static assets only: there is no Worker code, Cloudflare just serves build/.
+	"name": "passdaux-website",
+	"compatibility_date": "2026-06-01",
+	"assets": {
+		"directory": "./build"
+	},
+	// Empty but required: lets Cloudflare build a preview for each branch.
+	"previews": {}
+}
